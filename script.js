@@ -153,7 +153,7 @@ class Game extends Phaser.Scene {
     this.hud = this.text(16, 12, '', 22).setOrigin(0).setDepth(20);
     this.hud2 = this.text(W - 16, 12, '', 22).setOrigin(1, 0).setDepth(20).setAlign('right');
     this.hearts = [];
-    this.panel('Mochi Mayhem',
+    this.panel('Santri Mayhem',
       'Defend the moon garden!\n\nWASD / arrows: move     Mouse: aim, hold to shoot\n' +
       'Space: dash through danger     Q: star bomb     P: pause     F: full screen\n\nClick or press Enter');
   }
