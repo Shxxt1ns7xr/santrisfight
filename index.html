@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mochi Mayhem</title>
+    <style>
+      html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #3a3a42; overflow: hidden; }
+      #game { position: fixed; inset: 0; background: #3a3a42; }
+      #game canvas { display: block; width: 100% !important; height: 100% !important; margin: 0 !important; }
+      canvas { image-rendering: pixelated; }
+    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/phaser/3.80.1/phaser.min.js"></script>
+  </head>
+  <body>
+    <div id="game"></div>
+    <p id="msg" style="position:fixed;left:16px;right:16px;top:16px;color:#fff;font:18px monospace;z-index:2"></p>
+    <script>
+      // show load and script errors on screen instead of a blank page
+      addEventListener('error', e => {
+        const file = e.target && e.target.src;
+        if (file || e.message) document.getElementById('msg').textContent = file
+          ? 'Could not load ' + file + '. Check that it exists and that you are online.'
+          : 'Game error: ' + e.message + ' (line ' + e.lineno + ')';
+      }, true);
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
